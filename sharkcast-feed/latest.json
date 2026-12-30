@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-30T09:57:53.484082Z",
+  "checked_at": "2026-12-30T17:36:11.569338Z",
   "ok": true,
   "events": [
     {
       "id": "082b0df668575e646bcc",
-      "event_time": "2026-11-24T18:02:00Z",
+      "event_time": "2026-12-30T11:36:00Z",
       "category": "drumline",
       "species": "Tiger Shark",
       "tag_id": null,
@@ -17,14 +17,13 @@
     }
   ],
   "event_count": 1,
-  "latest_event_time": "2026-11-24T18:02:00Z",
+  "latest_event_time": "2026-12-30T11:36:00Z",
   "errors": [
     "https://xcancel.com/NSWSharkSmart/rss: HTTPError: HTTP Error 451: ",
     "https://nitter.net/NSWSharkSmart/rss: HTTPError: HTTP Error 410: Gone",
     "https://nitter.poast.org/NSWSharkSmart/rss: URLError: <urlopen error [Errno -5] No address associated with hostname>",
     "https://nitter.privacyredirect.com/NSWSharkSmart/rss: HTTPError: HTTP Error 403: Forbidden",
-    "https://nitter.tiekoetter.com/NSWSharkSmart/rss: HTTPError: HTTP Error 403: Forbidden",
-    "using last-good relay cache"
+    "https://nitter.tiekoetter.com/NSWSharkSmart/rss: HTTPError: HTTP Error 403: Forbidden"
   ],
   "relay_version": "1.2"
 }
