@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T22:57:29.211945Z",
+  "checked_at": "2026-12-31T03:36:28.038722Z",
   "ok": true,
   "events": [
     {
@@ -23,8 +23,7 @@
     "https://nitter.net/NSWSharkSmart/rss: HTTPError: HTTP Error 410: Gone",
     "https://nitter.poast.org/NSWSharkSmart/rss: URLError: <urlopen error [Errno -5] No address associated with hostname>",
     "https://nitter.privacyredirect.com/NSWSharkSmart/rss: HTTPError: HTTP Error 403: Forbidden",
-    "https://nitter.tiekoetter.com/NSWSharkSmart/rss: HTTPError: HTTP Error 403: Forbidden",
-    "using last-good relay cache"
+    "https://nitter.tiekoetter.com/NSWSharkSmart/rss: HTTPError: HTTP Error 403: Forbidden"
   ],
   "relay_version": "1.2"
 }
